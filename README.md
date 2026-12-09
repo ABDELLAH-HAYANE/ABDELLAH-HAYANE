@@ -83,8 +83,8 @@ print(me.greet())
 **GitHub in numbers**
 
 ```text
-Public repos            5
-Total commits           17
+Public repos            6
+Total commits           22
 Stars earned            0
 Followers               1
 ```
