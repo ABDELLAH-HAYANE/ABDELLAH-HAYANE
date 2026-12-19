@@ -10,7 +10,7 @@
 M.Eng. student in signal and image processing and machine learning.
 Curious about anything that learns: brains, models, signals, images, language.
 
-Math on paper, code on a GPU.
+Proofs on paper, experiments in code.
 
 </div>
 
