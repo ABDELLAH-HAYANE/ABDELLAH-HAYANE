@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source srcset="brain.webp" type="image/webp">
-  <img src="brain.gif" alt="Rotating 3D human cortex with waves of activity travelling from auditory to frontal language areas" width="560"/>
+  <source srcset="assets/brain.webp" type="image/webp">
+  <img src="assets/brain.gif" alt="Rotating 3D human cortex with waves of activity travelling from auditory to frontal language areas" width="560"/>
 </picture>
 
 # Abdellah Hayane | عبدالله حيان
